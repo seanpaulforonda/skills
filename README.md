@@ -24,6 +24,7 @@ Or pick a single skill:
 ```bash
 npx skills@latest add seanpaulforonda/skills --skill deadcode
 npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
+npx skills@latest add seanpaulforonda/skills --skill production-readiness
 ```
 
 ### Gemini CLI
@@ -50,6 +51,7 @@ Each skill in this repo captures a repeatable workflow I want my agent to follow
 
 - [`deadcode`](./skills/deadcode/SKILL.md): Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
 - [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md): Explains a GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
+- [`production-readiness`](./skills/production-readiness/SKILL.md): Runs a read only pre launch audit across SEO, security, forms, links, and code quality for web projects, backed by file level proof and a separate list for hosting checks.
 
 ## License
 

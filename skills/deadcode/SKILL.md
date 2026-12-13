@@ -31,6 +31,13 @@ When triggered, detect the project stack and leverage native tools if installed:
 | **Java / Kotlin** | `spotbugs`, `pmd` | Static symbol reference check |
 | **C / C++** | `cppcheck`, `clang-tidy` | Header & translation unit reference analysis |
 | **PHP / Ruby** | `phpstan`, `rubocop` | Method symbol lookup |
+| **C# / .NET** | `dotnet build` (IDE0051/IDE0052), `roslynator` | Compiler unused member and symbol check |
+| **Swift / iOS** | `periphery`, `swiftlint` | Module and symbol reference search |
+| **Dart / Flutter** | `dart analyze`, `dcm` | Analyzer unused element and import check |
+| **Elixir** | `mix compile --warnings-as-errors`, `credo` | Module and function reference search |
+| **Shell / Bash** | `shellcheck` | Unused function and variable search |
+| **SQL / GraphQL** | Schema / query linters | Unused table, column, query, or fragment reference check |
+| **Any Other Language / Framework** | Project compiler or linter if configured | Universal symbol, import, and entry point reference search |
 
 If no linter or compiler is configured (e.g. vanilla web projects or lightweight scripts), execute the **Fallback Static Analysis** procedure directly.
 
@@ -41,7 +48,10 @@ If no linter or compiler is configured (e.g. vanilla web projects or lightweight
 ### Phase 1: Stack & Architecture Reconnaissance
 1. Inspect the root directory to identify languages, package managers, and configuration files (`package.json`, `requirements.txt`, `pyproject.toml`, `Cargo.toml`, `go.mod`, etc.).
 2. Map the active entry points (e.g., `index.html`, `main.py`, `src/index.ts`, `main.go`).
-3. Note any public API exports, plugin hooks, or dynamically invoked symbols that should not be flagged as dead.
+3. Note any public API exports, plugin hooks, dynamically invoked symbols, or framework entry points that should not be flagged as dead:
+   - File based routes and conventions (e.g., Next.js `page.tsx`, `layout.tsx`, `route.ts`, `not-found.tsx`; Nuxt `pages/`, `server/api/`; SvelteKit `+page.svelte`, `+server.ts`; Astro `src/pages/`).
+   - Dependency injection, decorators, and reflection (e.g., NestJS, Angular, Spring, FastAPI, Django/Rails views and migrations).
+   - Auto generated code (e.g., Prisma, GraphQL codegen, OpenAPI clients, build outputs).
 
 ### Phase 2: Static Analysis & Cross-Referencing
 Search for the 5 categories of dead code:
