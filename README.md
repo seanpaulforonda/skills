@@ -39,17 +39,9 @@ git clone https://github.com/seanpaulforonda/skills.git
 
 ## Why These Skills Exist
 
-### #1: Dead code builds up fast
+AI agents are fast, yet they repeat the same small mistakes unless you give them clear rules. They leave behind dead code, skim past security risks, pick generic design defaults, or guess when they should verify.
 
-When you ship quickly with AI agents, unused functions, duplicate CSS rules, and commented out blocks pile up. Most agents either miss them or delete code that is still wired up somewhere else.
-
-Run [`/deadcode`](./skills/deadcode/SKILL.md) to scan the project with native linters or static analysis, report every unused item with line numbers, and wait for your approval before deleting anything.
-
-### #2: Checking new GitHub repos takes too long
-
-Before cloning a random repo or installing someone else's skill, you want to know what it does, whether it has hidden prompt injections or destructive install scripts, and whether it is safe to run.
-
-Run [`/github-repo-explainer <repo-url>`](./skills/github-repo-explainer/SKILL.md) to get a short breakdown of the repo, its security risks, and a plain `SAFE`, `CAUTION`, or `DANGEROUS` verdict.
+Each skill in this repo captures a repeatable workflow I want my agent to follow every time. They are small, editable Markdown files you can drop into any project, tweak to fit your own taste, and mix across coding, design, motion, or whatever you are building next.
 
 ## Reference
 
