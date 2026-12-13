@@ -1,6 +1,6 @@
 # Skills for AI-Assisted Designers and Developers
 
-[![skills.sh](https://skills.sh/b/seanpaulforonda/skills)](https://skills.sh/seanpaulforonda/skills)
+[![skills.sh](https://img.shields.io/badge/skills.sh-seanpaulforonda%2Fskills-000000?style=flat-square)](https://skills.sh/seanpaulforonda/skills)
 ![Antigravity](https://img.shields.io/badge/Antigravity-111827?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
