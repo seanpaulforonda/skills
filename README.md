@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Skills for AI-Assisted Designers and Developers" width="400" />
+<img src="banner.webp" alt="Skills for AI-Assisted Designers and Developers" width="400" />
 
 # Skills for AI-Assisted Designers and Developers
 
