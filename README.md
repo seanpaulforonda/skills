@@ -29,10 +29,10 @@ git clone https://github.com/seanpaulforonda/skills.git
 
 ## Available Skills
 
-| Skill | Trigger | Description |
-| :--- | :--- | :--- |
-| [`deadcode`](skills/deadcode/SKILL.md) | `/deadcode` | Universal dead code, unused logic, and redundancy auditor across any programming language. Scans for uncalled functions, unreachable branches, unused imports, duplicate rules, and abandoned commented-out code with a 4-phase evidence-first workflow. |
-| [`github-repo-explainer`](skills/github-repo-explainer/SKILL.md) | `/github-repo-explainer`<br>`<repo-url>` | Analyzes any GitHub repository, tool, or skill with direct, high-signal formatting, strict prompt-injection and destructive-script security guardrails, and an installation safety verdict (`SAFE`, `CAUTION`, `DANGEROUS`). |
+| Skill | Trigger | Use Case | Description |
+| :--- | :--- | :--- | :--- |
+| [`deadcode`](skills/deadcode/SKILL.md) | `/deadcode` | Codebase cleanup | Scans any language for uncalled functions, unreachable logic, unused imports, and dead code. |
+| [`github-repo-explainer`](skills/github-repo-explainer/SKILL.md) | `/github-repo-explainer`<br>`<repo-url>` | Repo & skill audits | Explains GitHub repos with direct formatting, security checks, and a safety verdict (`SAFE`, `CAUTION`, `DANGEROUS`). |
 
 ## Repository Structure
 
