@@ -1,3 +1,5 @@
+<img src="banner.png" alt="Skills for AI-Assisted Designers and Developers" width="400" />
+
 # Skills for AI-Assisted Designers and Developers
 
 [![skills.sh](https://img.shields.io/badge/skills.sh-seanpaulforonda%2Fskills-000000?style=flat-square)](https://skills.sh/seanpaulforonda/skills)
