@@ -12,7 +12,8 @@ Check these items on public facing pages and root layouts.
 ## Open Graph and Social Previews
 
 * `og:title`, `og:description`, `og:image`, and `og:url` are defined on root or page metadata.
-* Referenced `og:image` file actually exists in `public/` (or resolves to a valid absolute URL) and does not point to `localhost`.
+* Twitter / X card tags (`twitter:card` such as `summary_large_image`, `twitter:title`, `twitter:description`, and `twitter:image`) are defined alongside Open Graph tags.
+* Referenced `og:image` and `twitter:image` files actually exist in `public/` (or resolve to a valid absolute URL) and do not point to `localhost`.
 
 ## Crawlability and Icons
 
