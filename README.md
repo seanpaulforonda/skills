@@ -6,7 +6,7 @@
 ![Codex](https://img.shields.io/badge/Codex-compatible-10A37F?style=flat-square)
 ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-compatible-4285F4?style=flat-square)
 
-Personal agent skills I built for my own day to day coding and repo checks. They are plain Markdown files that work with any coding agent supporting `SKILL.md`. I keep adding to this repo whenever I build a new one worth sharing.
+Reusable AI agent skills I build for my own work across coding, design, motion, and everyday workflows. They are plain Markdown files that work with any agent supporting `SKILL.md`, and I add new ones here whenever I build something worth sharing.
 
 ## Installation
 
