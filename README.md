@@ -19,6 +19,7 @@ Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your pr
 | :--- | :--- | :--- |
 | [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. |
 | [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, page, or app. |
+| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build + Review | When optimizing assets, fonts, responsive CSS, 3D gating, forms, or client state. |
 | [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up dead code in any language or framework. |
 | [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. |
 
@@ -35,6 +36,7 @@ Or install a single skill:
 ```bash
 npx skills@latest add seanpaulforonda/skills --skill production-readiness
 npx skills@latest add seanpaulforonda/skills --skill ui-ux-principles-and-standards
+npx skills@latest add seanpaulforonda/skills --skill frontend-optimization
 npx skills@latest add seanpaulforonda/skills --skill deadcode
 npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
 ```
@@ -60,6 +62,7 @@ Once installed, trigger a skill directly in your agent chat:
 * **Launch audit:** `"Run production-readiness on this repo before I deploy."`
 * **Build UI:** `"Use ui-ux-principles-and-standards to build a checkout modal."`
 * **Review UI:** `"Review my pricing page using ui-ux-principles-and-standards."`
+* **Optimize frontend:** `"Use frontend-optimization to check my images, fonts, forms, and responsive layout."`
 * **Cleanup:** `"Run /deadcode on src/ and show me what can be removed safely."`
 * **Inspect a repo:** `"Explain https://github.com/owner/repo with github-repo-explainer."`
 
@@ -67,6 +70,7 @@ Once installed, trigger a skill directly in your agent chat:
 
 * [`production-readiness`](./skills/production-readiness/SKILL.md) — Audits your website or web app before launch across SEO, security, forms, links, and code quality with file level proof and a separate list for hosting checks.
 * [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) — Applies UX laws, the 5 UI states, button locks, accessibility, concentric border radius, and GPU safe motion when building or reviewing interfaces.
+* [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) — Optimizes browser performance, responsive CSS (`clamp()` and breakpoints), `.woff2`/`.webp`/`.svg` assets, 3D gating below `1100px`, forms, mobile uploads, caching, and UTC/local timestamps.
 * [`deadcode`](./skills/deadcode/SKILL.md) — Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
 * [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) — Breaks down any GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
 
