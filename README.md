@@ -17,10 +17,10 @@ Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your pr
 
 | Skill | Mode | When to use it |
 | :--- | :--- | :--- |
-| [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. Checks SEO, security, forms, links, and code quality with file level proof, plus a separate list for hosting checks. |
-| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, page, or app. Applies UX laws, the 5 UI states, button locks, accessibility, and GPU safe motion. |
-| [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up a codebase in any language. Finds uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code. |
-| [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. Breaks it down in short sections with prompt injection and script safety checks. |
+| [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. |
+| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, page, or app. |
+| [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up dead code in any language or framework. |
+| [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. |
 
 ## Installation
 
@@ -62,6 +62,13 @@ Once installed, trigger a skill directly in your agent chat:
 * **Review UI:** `"Review my pricing page using ui-ux-principles-and-standards."`
 * **Cleanup:** `"Run /deadcode on src/ and show me what can be removed safely."`
 * **Inspect a repo:** `"Explain https://github.com/owner/repo with github-repo-explainer."`
+
+## Reference
+
+* [`production-readiness`](./skills/production-readiness/SKILL.md) — Audits your website or web app before launch across SEO, security, forms, links, and code quality with file level proof and a separate list for hosting checks.
+* [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) — Applies UX laws, the 5 UI states, button locks, accessibility, concentric border radius, and GPU safe motion when building or reviewing interfaces.
+* [`deadcode`](./skills/deadcode/SKILL.md) — Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
+* [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) — Breaks down any GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
 
 ## Contributing
 
