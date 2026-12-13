@@ -1,10 +1,10 @@
-# skills
+# Skills for AI-Assisted Designers and Developers
 
-![Antigravity](https://img.shields.io/badge/Antigravity-compatible-111827?style=flat-square)
-![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-D97757?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-compatible-000000?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-compatible-10A37F?style=flat-square)
-![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-compatible-4285F4?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-111827?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square)
+![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square)
 
 Reusable AI agent skills I build for my own work across coding, design, motion, and everyday workflows. They are plain Markdown files that work with any agent supporting `SKILL.md`, and I add new ones here whenever I build something worth sharing.
 
