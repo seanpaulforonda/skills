@@ -18,8 +18,8 @@ Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your pr
 | Skill | Mode | When to use it |
 | :--- | :--- | :--- |
 | [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. |
-| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, page, or app. |
-| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build + Review | When optimizing assets, fonts, responsive CSS, 3D gating, forms, or client state. |
+| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build&nbsp;+&nbsp;Review | While building or reviewing any component, page, or app. |
+| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build&nbsp;+&nbsp;Review | When optimizing assets, fonts, responsive CSS, 3D gating, forms, or client state. |
 | [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up dead code in any language or framework. |
 | [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. |
 
