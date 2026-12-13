@@ -9,7 +9,18 @@
 ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square)
 ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square)
 
-Reusable AI agent skills I build for my own work across coding, design, motion, and everyday workflows. They are plain Markdown files that work with any agent supporting `SKILL.md`, and I add new ones here whenever I build something worth sharing.
+I built these skills because AI agents move fast, yet they keep forgetting the same practical details: leftover dead code, missing SEO and security checks, unlocked submit buttons, tiny mobile tap targets, and missing empty or error states.
+
+Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your project so your agent audits, builds, or applies those standards automatically on whatever you are working on.
+
+## Skills included
+
+| Skill | Mode | When to use it |
+| :--- | :--- | :--- |
+| [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. Checks SEO, security, forms, links, and code quality with file level proof, plus a separate list for hosting checks. |
+| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, page, or app. Applies UX laws, the 5 UI states, button locks, accessibility, and GPU safe motion. |
+| [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up a codebase in any language. Finds uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code. |
+| [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. Breaks it down in short sections with prompt injection and script safety checks. |
 
 ## Installation
 
@@ -19,13 +30,13 @@ Install all skills with the [skills CLI](https://github.com/vercel-labs/skills):
 npx skills@latest add seanpaulforonda/skills
 ```
 
-Or pick a single skill:
+Or install a single skill:
 
 ```bash
-npx skills@latest add seanpaulforonda/skills --skill deadcode
-npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
 npx skills@latest add seanpaulforonda/skills --skill production-readiness
 npx skills@latest add seanpaulforonda/skills --skill ui-ux-principles-and-standards
+npx skills@latest add seanpaulforonda/skills --skill deadcode
+npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
 ```
 
 ### Gemini CLI
@@ -42,19 +53,20 @@ Clone the repo and copy any folder from `skills/` into your agent's local skills
 git clone https://github.com/seanpaulforonda/skills.git
 ```
 
-## Why These Skills Exist
+## Example prompts
 
-AI agents are fast, yet they repeat the same small mistakes unless you give them clear rules. They leave behind dead code, skim past security risks, pick generic design defaults, or guess when they should verify.
+Once installed, trigger a skill directly in your agent chat:
 
-Each skill in this repo captures a repeatable workflow I want my agent to follow every time. They are small, editable Markdown files you can drop into any project, tweak to fit your own taste, and mix across coding, design, motion, or whatever you are building next.
+* **Launch audit:** `"Run production-readiness on this repo before I deploy."`
+* **Build UI:** `"Use ui-ux-principles-and-standards to build a checkout modal."`
+* **Review UI:** `"Review my pricing page using ui-ux-principles-and-standards."`
+* **Cleanup:** `"Run /deadcode on src/ and show me what can be removed safely."`
+* **Inspect a repo:** `"Explain https://github.com/owner/repo with github-repo-explainer."`
 
-## Reference
+## Contributing
 
-- [`deadcode`](./skills/deadcode/SKILL.md): Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
-- [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md): Explains a GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
-- [`production-readiness`](./skills/production-readiness/SKILL.md): Runs a read only pre launch audit across SEO, security, forms, links, and code quality for web projects, backed by file level proof and a separate list for hosting checks.
-- [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md): Applies UX laws, functional UI feedback standards, and performance safe motion rules when building or reviewing web and app interfaces.
+These are living files I update as I build. If you spot a missing check or want to suggest an improvement, open an issue or pull request.
 
 ## License
 
-MIT License. Copyright (c) 2026 seanpaulforonda.
+MIT License. Copyright (c) 2026 [Sean Paul Foronda](https://github.com/seanpaulforonda).

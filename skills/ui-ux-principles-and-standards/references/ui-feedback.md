@@ -25,6 +25,9 @@ Every data driven view or interactive component must handle all five states inst
 * Use semantic `<button>` and `<a>` elements instead of clickable `<div>` elements so keyboard and screen reader users can operate every control.
 * Support full keyboard navigation (`Tab` order, `Enter`/`Space` activation, `Esc` to close overlays).
 
+### Surface Geometry
+* Match nested rounded corners with concentric border radius (`innerRadius = max(0, outerRadius - padding)`) so inner cards, inputs, and buttons align cleanly inside outer containers.
+
 ## Situational Patterns (Use Only When Product Fits)
 
 * **Splash screen**: Use only on heavy apps or PWAs that must hydrate auth or assets before rendering the first view. Skip on fast websites and landing pages.
