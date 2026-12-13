@@ -1,56 +1,60 @@
 # skills
 
-An actively growing collection of reusable AI agent skills for coding, security auditing, and repository analysis. Compatible with Antigravity, Claude Code, Cursor, Codex, and other `SKILL.md` agents. More skills will be added over time.
+![Antigravity](https://img.shields.io/badge/Antigravity-compatible-111827?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-D97757?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-compatible-000000?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-compatible-10A37F?style=flat-square)
+![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-compatible-4285F4?style=flat-square)
 
-## Install
+Personal agent skills I built for my own day to day coding and repo checks. They are plain Markdown files that work with any coding agent supporting `SKILL.md`. I keep adding to this repo whenever I build a new one worth sharing.
 
-### Using the skills CLI (Recommended)
+## Installation
 
-Install all skills using the [skills CLI](https://github.com/vercel-labs/skills):
-
-```bash
-npx skills add seanpaulforonda/skills
-```
-
-Or install a specific skill:
+Install all skills with the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add seanpaulforonda/skills --skill deadcode
-npx skills add seanpaulforonda/skills --skill github-repo-explainer
+npx skills@latest add seanpaulforonda/skills
 ```
 
-### Manual Install
+Or pick a single skill:
 
-Clone this repository and copy any skill folder from `skills/` into your agent's local skills directory (for example, `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.cursor/skills/`):
+```bash
+npx skills@latest add seanpaulforonda/skills --skill deadcode
+npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
+```
+
+### Gemini CLI
+
+```bash
+gemini skills install https://github.com/seanpaulforonda/skills.git --path skills
+```
+
+### Manual install
+
+Clone the repo and copy any folder from `skills/` into your agent's local skills directory (such as `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.cursor/skills/`):
 
 ```bash
 git clone https://github.com/seanpaulforonda/skills.git
 ```
 
-## Available Skills
+## Why These Skills Exist
 
-| Skill | Trigger | Use Case | Description |
-| :--- | :--- | :--- | :--- |
-| [`deadcode`](skills/deadcode/SKILL.md) | `/deadcode` | Codebase cleanup | Scans any language for uncalled functions, unreachable logic, unused imports, and dead code. |
-| [`github-repo-explainer`](skills/github-repo-explainer/SKILL.md) | `/github-repo-explainer`<br>`<repo-url>` | Repo & skill audits | Explains GitHub repos with direct formatting, security checks, and a safety verdict (`SAFE`, `CAUTION`, `DANGEROUS`). |
+### #1: Dead code builds up fast
 
-## Repository Structure
+When you ship quickly with AI agents, unused functions, duplicate CSS rules, and commented out blocks pile up. Most agents either miss them or delete code that is still wired up somewhere else.
 
-```text
-skills/
-├── deadcode/
-│   └── SKILL.md
-└── github-repo-explainer/
-    └── SKILL.md
-```
+Run [`/deadcode`](./skills/deadcode/SKILL.md) to scan the project with native linters or static analysis, report every unused item with line numbers, and wait for your approval before deleting anything.
 
-Each skill lives in its own folder under `skills/<skill-name>/` with a `SKILL.md` entry file.
+### #2: Checking new GitHub repos takes too long
 
-## Adding a New Skill
+Before cloning a random repo or installing someone else's skill, you want to know what it does, whether it has hidden prompt injections or destructive install scripts, and whether it is safe to run.
 
-1. Create a new folder: `skills/<skill-name>/SKILL.md` with YAML frontmatter (`name`, `description`, `license`, `metadata.author`).
-2. Keep instructions portable (no hardcoded local paths, secrets, or host-specific tool names).
-3. Add a row to the **Available Skills** table and update the **Repository Structure** tree in this README.
+Run [`/github-repo-explainer <repo-url>`](./skills/github-repo-explainer/SKILL.md) to get a short breakdown of the repo, its security risks, and a plain `SAFE`, `CAUTION`, or `DANGEROUS` verdict.
+
+## Reference
+
+- [`deadcode`](./skills/deadcode/SKILL.md): Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
+- [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md): Explains a GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
 
 ## License
 
