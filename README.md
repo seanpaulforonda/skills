@@ -13,6 +13,14 @@ I built these skills because AI agents move fast, yet they keep forgetting the s
 
 Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your project so your agent audits, builds, or applies those standards automatically on whatever you are working on.
 
+## Why these skills?
+
+Most AI agent skills either dump generic advice ("write clean code") or lock you into a specific framework. These skills are different:
+
+* **Stack-agnostic**: Works across React, Next.js, Vue, plain HTML/CSS/JS, PHP, Python, and other stacks without requiring a specific library.
+* **Concrete and verifiable**: Every check names exact thresholds, failure modes, and proof requirements (such as file paths, line numbers, and build checks) instead of vague best practices.
+* **Lightweight plain Markdown**: Zero build steps, zero extra dependencies, and portable across Antigravity, Claude Code, Cursor, Codex, and Gemini CLI.
+
 ## Skills included
 
 | Skill | Mode | When to use it |
