@@ -1,6 +1,6 @@
-<img src="banner.png" alt="Skills for AI-Assisted Designers and Developers" width="400" />
+<img src="banner.png" alt="Skills for AI Assisted Designers and Developers" width="400" />
 
-# Skills for AI-Assisted Designers and Developers
+# Skills for AI Assisted Designers and Developers
 
 [![skills.sh](https://img.shields.io/badge/skills.sh-seanpaulforonda%2Fskills-000000?style=flat-square)](https://skills.sh/seanpaulforonda/skills)
 ![Antigravity](https://img.shields.io/badge/Antigravity-111827?style=flat-square)
@@ -9,57 +9,75 @@
 ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square)
 ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square)
 
-I built these skills because AI agents move fast, yet they keep forgetting the same practical details: leftover dead code, missing SEO and security checks, unlocked submit buttons, tiny mobile tap targets, and missing empty or error states.
+I built these skills because coding agents move fast, yet they keep missing the same practical details: leftover dead code, missing SEO and security checks, submit buttons that allow double clicks, small mobile tap targets, and missing empty or error states.
 
-Every skill here is a plain Markdown file (`SKILL.md`) you can drop into your project so your agent audits, builds, or applies those standards automatically on whatever you are working on.
+Every skill here is a plain Markdown file (`SKILL.md`) you can add to your project so your agent audits, builds, or applies these rules on whatever you are working on. Browse the full docs catalog at [skillsforagents.pages.dev](https://skillsforagents.pages.dev).
 
 ## Why these skills?
 
-Most AI agent skills either dump generic advice ("write clean code") or lock you into a specific framework. These skills are different:
+Most agent skills give vague advice or lock you into one framework. These skills stay practical and clear:
 
-* **Stack-agnostic**: Works across React, Next.js, Vue, plain HTML/CSS/JS, PHP, Python, and other stacks without requiring a specific library.
-* **Concrete and verifiable**: Every check names exact thresholds, failure modes, and proof requirements (such as file paths, line numbers, and build checks) instead of vague best practices.
-* **Lightweight plain Markdown**: Zero build steps, zero extra dependencies, and portable across Antigravity, Claude Code, Cursor, Codex, and Gemini CLI.
+* **Works on any stack:** Runs on React, Next.js, Vue, plain HTML and CSS, PHP, and Python without locking you into one framework.
+* **Clear rules with proof:** Every check names exact limits, what can break, and the exact file and line number to inspect.
+* **Plain Markdown files:** No build tools or extra packages needed. Drop a skill folder into your agent directory and start using it across Antigravity, Claude Code, Cursor, OpenAI Codex, and Gemini CLI.
 
 ## Skills included
 
 | Skill | Mode | When to use it |
 | :--- | :--- | :--- |
+| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, form, modal, or page. |
+| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build + Review | When optimizing images, fonts, responsive CSS, 3D gating, forms, or client state. |
+| [`backend-best-practices`](./skills/backend-best-practices/SKILL.md) | Build + Review | When building or auditing APIs, auth, Postgres RLS, private storage, or payment webhooks. |
+| [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up unused code in any language or framework. |
 | [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. |
-| [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build&nbsp;+&nbsp;Review | While building or reviewing any component, page, or app. |
-| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build&nbsp;+&nbsp;Review | When optimizing assets, fonts, responsive CSS, 3D gating, forms, or client state. |
-| [`backend-best-practices`](./skills/backend-best-practices/SKILL.md) | Build&nbsp;+&nbsp;Review | When building or auditing APIs, auth, Postgres/RLS, storage, or payment flows. |
-| [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up dead code in any language or framework. |
-| [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before installing or studying an unfamiliar GitHub repo or skill. |
+| [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) | Explain | Before cloning or installing an unfamiliar GitHub repo or skill. |
 
 ## Installation
 
-Install all skills with the [skills CLI](https://github.com/vercel-labs/skills):
+Install all skills with the official [skills CLI](https://github.com/vercel-labs/skills) (add `-g` to install globally for your user profile):
 
 ```bash
-npx skills@latest add seanpaulforonda/skills
+npx skills add seanpaulforonda/skills
 ```
 
-Or install a single skill:
+Install for a specific AI agent:
 
 ```bash
-npx skills@latest add seanpaulforonda/skills --skill production-readiness
-npx skills@latest add seanpaulforonda/skills --skill ui-ux-principles-and-standards
-npx skills@latest add seanpaulforonda/skills --skill frontend-optimization
-npx skills@latest add seanpaulforonda/skills --skill backend-best-practices
-npx skills@latest add seanpaulforonda/skills --skill deadcode
-npx skills@latest add seanpaulforonda/skills --skill github-repo-explainer
+# Claude Code (.claude/skills/ or ~/.claude/skills/)
+npx skills add seanpaulforonda/skills -a claude-code
+
+# OpenAI Codex (.agents/skills/ or ~/.agents/skills/)
+npx skills add seanpaulforonda/skills -a codex
+
+# Cursor (.agents/skills/ or ~/.cursor/skills/)
+npx skills add seanpaulforonda/skills -a cursor
+
+# Antigravity (.agents/skills/ or ~/.gemini/config/skills/)
+npx skills add seanpaulforonda/skills -a antigravity
 ```
 
 ### Gemini CLI
+
+Install directly with the built in Gemini CLI skills command:
 
 ```bash
 gemini skills install https://github.com/seanpaulforonda/skills.git --path skills
 ```
 
+### Install a single skill
+
+```bash
+npx skills add seanpaulforonda/skills --skill ui-ux-principles-and-standards
+npx skills add seanpaulforonda/skills --skill frontend-optimization
+npx skills add seanpaulforonda/skills --skill backend-best-practices
+npx skills add seanpaulforonda/skills --skill deadcode
+npx skills add seanpaulforonda/skills --skill production-readiness
+npx skills add seanpaulforonda/skills --skill github-repo-explainer
+```
+
 ### Manual install
 
-Clone the repo and copy any folder from `skills/` into your agent's local skills directory (such as `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.cursor/skills/`):
+Clone the repo and copy any folder from `skills/` into your agent's local skills folder (such as `~/.gemini/config/skills/`, `~/.gemini/skills/`, `~/.claude/skills/`, `~/.cursor/skills/`, or `~/.agents/skills/`):
 
 ```bash
 git clone https://github.com/seanpaulforonda/skills.git
@@ -67,24 +85,23 @@ git clone https://github.com/seanpaulforonda/skills.git
 
 ## Example prompts
 
-Once installed, trigger a skill directly in your agent chat:
+Once installed, run a skill by typing a plain sentence in your agent chat:
 
-* **Launch audit:** `"Run production-readiness on this repo before I deploy."`
-* **Build UI:** `"Use ui-ux-principles-and-standards to build a checkout modal."`
-* **Review UI:** `"Review my pricing page using ui-ux-principles-and-standards."`
-* **Optimize frontend:** `"Use frontend-optimization to check my images, fonts, forms, and responsive layout."`
-* **Harden backend:** `"Review my API routes and payment handlers with backend-best-practices."`
-* **Cleanup:** `"Run /deadcode on src/ and show me what can be removed safely."`
-* **Inspect a repo:** `"Explain https://github.com/owner/repo with github-repo-explainer."`
+* **Launch audit:** `"Run /production-readiness to audit this repo before I deploy."`
+* **Build UI:** `"Use /ui-ux-principles-and-standards to build a checkout modal with inline validation."`
+* **Optimize frontend:** `"Use /frontend-optimization on my images, fonts, forms, and responsive layout."`
+* **Harden backend:** `"Review my API routes and payment handlers with /backend-best-practices."`
+* **Cleanup:** `"/deadcode scan src/ and show me what can be removed safely."`
+* **Inspect a repo:** `"Check github.com/owner/repo with /github-repo-explainer before I install it."`
 
 ## Reference
 
-* [`production-readiness`](./skills/production-readiness/SKILL.md) — Audits your website or web app before launch across SEO, security, forms, links, and code quality with file level proof and a separate list for hosting checks.
-* [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) — Applies UX laws, the 5 UI states, button locks, accessibility, concentric border radius, and GPU safe motion when building or reviewing interfaces.
-* [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) — Optimizes browser performance, responsive CSS (`clamp()` and breakpoints), `.woff2`/`.webp`/`.svg` assets, 3D gating below `1100px`, forms, mobile uploads, caching, and UTC/local timestamps.
-* [`backend-best-practices`](./skills/backend-best-practices/SKILL.md) — Enforces backend security, ownership checks, RLS, database normalization, pooling, private storage, safe account deletion, payment idempotency, and webhook recovery.
-* [`deadcode`](./skills/deadcode/SKILL.md) — Scans any language for uncalled functions, unreachable logic, unused imports, duplicate rules, and commented out code, then verifies the build after cleanup.
-* [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md) — Breaks down any GitHub repo or skill in short, direct sections with prompt injection and script safety checks.
+* [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md): Applies practical UX laws, all 5 UI states, button locks against double clicks, and GPU safe motion when building or reviewing screens. Adapts rules to your interface type and returns file and line cited findings in read only review mode.
+* [`frontend-optimization`](./skills/frontend-optimization/SKILL.md): Optimizes images, font weights, fluid responsive layouts, form autofill, and heavy 3D scenes on smaller screens. Checks client caching and local timestamps too, with a read only review mode that reports exact files and measurements.
+* [`backend-best-practices`](./skills/backend-best-practices/SKILL.md): Checks API auth, resource ownership, input validation, Postgres row level security, private file storage, and payment webhooks. Detects your backend stack first so it skips unused checks and flags real security or billing risks with file and line proof.
+* [`deadcode`](./skills/deadcode/SKILL.md): Scans any language for uncalled functions, unreachable code, unused imports, duplicate rules, and leftover commented blocks. Presents a read only report with line numbers and risk levels first, then runs build or syntax checks after approved cleanup.
+* [`production-readiness`](./skills/production-readiness/SKILL.md): Runs a read only pre launch audit covering SEO metadata, security headers, exposed secrets, forms, 404 pages, and broken links. Groups findings by launch priority with exact file proof and lists separate hosting checks to verify outside the codebase.
+* [`github-repo-explainer`](./skills/github-repo-explainer/SKILL.md): Reads any GitHub repository or skill file in short, plain sections so you understand what it does and how to run it fast. Audits for prompt injection, destructive scripts, and exposed secrets before giving a SAFE, CAUTION, or DANGEROUS verdict.
 
 ## Contributing
 
