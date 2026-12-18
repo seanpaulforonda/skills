@@ -15,4 +15,5 @@
 
 * Use connection pooling (such as PgBouncer, Supabase pooler, or ORM pool config) and cache expensive read heavy queries so traffic spikes do not exhaust database connections.
 * Always enforce `LIMIT` / cursor or offset pagination on list queries so growing tables never load unbounded rows into memory.
+* Add indexes on foreign keys and frequently filtered or sorted columns (`WHERE`, `JOIN`, `ORDER BY`) so list and lookup queries do not degrade into full table scans as data grows.
 * Store private user uploads in private storage buckets and serve them through short lived signed URLs or authenticated proxy routes rather than public URLs.

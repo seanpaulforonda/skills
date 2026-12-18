@@ -14,6 +14,7 @@ Use motion to clarify state changes and spatial relationships, never to delay th
 * Overlays (dialogs, drawers, panels): `200ms` to `350ms`.
 * Use `ease-out` for entrances (fast start, gentle settle) and `ease-in` for exits. Avoid `linear` easing for UI movement (use `linear` only for continuous progress bars or loaders).
 * Animate accordions smoothly without height jumps (for example, CSS grid `grid-template-rows: 0fr` to `1fr`).
+* Match animation to frequency of use: the more often a control or action is used, the less it should animate (keep high frequency actions near instant or un-animated).
 
 ## Situational Patterns (Use Only When Product Fits)
 

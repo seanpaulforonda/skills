@@ -55,7 +55,7 @@ Write the report like a clear code review from a senior engineer:
 * Explain what the code currently does, what breaks in production if shipped as is, and the exact fix.
 * Group findings by real launch impact: **Fix before launch** (blockers) and **Should fix soon** (important gaps).
 * Include a concise **Verified and passing** section listing the checks confirmed in code with file paths.
-* Include a **Check outside the codebase** section with only the manual checks relevant to this stack.
+* Include a **Check outside the codebase** section with only the manual checks relevant to this stack, with a short step for how to verify each item.
 * End with: `No files were edited. Tell me which numbers you want fixed.`
 
 ### Template
@@ -88,9 +88,9 @@ Reviewed `<checked directories>` for this <detected stack>. <One sentence verdic
 
 ## Check outside the codebase
 
-These cannot be verified from local files:
+Run these checks on your deployed site before launch:
 
-* [ ] <Relevant external or hosting check.>
+* [ ] <Check name>: <Short, concrete step showing how to verify it.>
 
 No files were edited. Tell me which numbers you want fixed.
 ```

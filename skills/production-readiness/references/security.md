@@ -15,6 +15,7 @@ Apply all secret and header checks to every web project. Skip database, auth, st
 * CORS does not use `Access-Control-Allow-Origin: *` on routes that accept cookies or `Authorization` headers.
 * Auth endpoints, contact forms, and public write APIs have rate limiting.
 * Public forms (contact, signup, comments) include spam protection (honeypot, Turnstile, or server side throttling).
+* Dependencies have a committed lockfile and pass a vulnerability check (`npm audit`, `pnpm audit`, `pip-audit`, or equivalent) with no unresolved high or critical issues.
 
 ## Database, Auth, and Storage (Full Stack Only)
 
