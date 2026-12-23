@@ -1,22 +1,24 @@
 ---
 name: frontend-optimization
 description: >-
-  Applies browser performance, responsive CSS, asset optimization, and form data
-  handling standards when building or reviewing web frontends. Use when optimizing
-  images, fonts, 3D scenes, responsive layouts, forms, uploads, client caching, or
-  timestamps. Skip for backend database work, visual brand design, or SEO audits.
+  Applies browser performance, responsive CSS, media delivery, WebGL hygiene,
+  scroll performance, HTTP caching, and form data handling standards when
+  building or reviewing web frontends. Use when optimizing images, videos,
+  fonts, 3D scenes, scroll effects, responsive layouts, forms, uploads,
+  caching, or timestamps. Skip for backend database work, visual brand design,
+  or SEO audits.
 ---
 
 # Frontend Optimization
 
-Build fast, responsive web frontends that handle forms, media, fonts, and client state cleanly. Supports two modes: **build** (apply standards directly while coding) and **review** (read only audit with file level proof).
+Build fast, responsive web frontends that handle media, fonts, scroll effects, forms, and client state cleanly. Supports two modes: **build** (apply standards directly while coding) and **review** (read only audit with file level proof).
 
 ## Step 1: Identify Product Type and Mode
 
 Identify what kind of frontend you are working on first and skip rules that do not apply:
-* **Static site or portfolio**: Focus on image compression, `.woff2` weights, `aspect-ratio`, lazy loading, `clamp()`, breakpoints, and 3D gating if WebGL exists. Skip app state persistence or photo upload checks when absent.
-* **Web app or dashboard**: Focus on client caching, saving multi step state, UTC vs local timestamps, forms, and responsive table/grid overflow.
-* **Form or media heavy app**: Focus on `autocomplete`, forgiving input normalization, client side mobile photo compression, and responsive validation.
+* **Static site or portfolio**: Focus on responsive images, video delivery, `.woff2` weights, `aspect-ratio`, lazy loading, `clamp()`, breakpoints, touch hover gating, scroll performance, HTTP caching tiers, and WebGL/3D lifecycle hygiene when 3D exists. Skip app state persistence or photo upload checks when absent.
+* **Web app or dashboard**: Focus on route scoped JS splitting, HTTP and client caching, `bfcache` safe lifecycles, saving multi step state, UTC vs local timestamps, forms, and responsive table/grid overflow.
+* **Form or media heavy app**: Focus on `autocomplete`, forgiving input normalization, `res.ok` error recovery, client side mobile photo compression, video bitrate and viewport gating, and responsive validation.
 
 Choose the mode from the user's request:
 * **Build mode** (user asks to build or optimize a page, layout, form, or asset pipeline): Load only the relevant reference files below and apply the rules directly in code.
@@ -25,9 +27,9 @@ Choose the mode from the user's request:
 ## Reference Files
 
 Load only the files needed for the current task:
-* Forms, inputs, and mobile uploads: [references/forms.md](./references/forms.md)
-* Breakpoints and fluid responsive layout: [references/responsive.md](./references/responsive.md)
-* Assets, fonts, 3D gating, caching, and timestamps: [references/performance.md](./references/performance.md)
+* Forms, inputs, error recovery, and mobile uploads: [references/forms.md](./references/forms.md)
+* Breakpoints, touch hover gating, and fluid responsive layout: [references/responsive.md](./references/responsive.md)
+* Assets, videos, fonts, WebGL/3D, scroll performance, caching, and timestamps: [references/performance.md](./references/performance.md)
 
 ## Review Output Format
 

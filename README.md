@@ -26,7 +26,7 @@ Most agent skills give vague advice or lock you into one framework. These skills
 | Skill | Mode | When to use it |
 | :--- | :--- | :--- |
 | [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md) | Build + Review | While building or reviewing any component, form, modal, or page. |
-| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build + Review | When optimizing images, fonts, responsive CSS, 3D gating, forms, or client state. |
+| [`frontend-optimization`](./skills/frontend-optimization/SKILL.md) | Build + Review | When optimizing images, videos, fonts, scroll effects, responsive CSS, WebGL/3D, caching, or forms. |
 | [`backend-best-practices`](./skills/backend-best-practices/SKILL.md) | Build + Review | When building or auditing APIs, auth, Postgres RLS, private storage, or payment webhooks. |
 | [`deadcode`](./skills/deadcode/SKILL.md) | Audit | When cleaning up unused code in any language or framework. |
 | [`production-readiness`](./skills/production-readiness/SKILL.md) | Audit | Before launching a website or web app. |
@@ -97,7 +97,7 @@ Once installed, run a skill by typing a plain sentence in your agent chat:
 ## Reference
 
 * [`ui-ux-principles-and-standards`](./skills/ui-ux-principles-and-standards/SKILL.md): Applies practical UX laws, all 5 UI states, button locks against double clicks, and GPU safe motion when building or reviewing screens. Adapts rules to your interface type and returns file and line cited findings in read only review mode.
-* [`frontend-optimization`](./skills/frontend-optimization/SKILL.md): Optimizes images, font weights, fluid responsive layouts, form autofill, and heavy 3D scenes on smaller screens. Checks client caching and local timestamps too, with a read only review mode that reports exact files and measurements.
+* [`frontend-optimization`](./skills/frontend-optimization/SKILL.md): Optimizes responsive images, video delivery, `.woff2` fonts, scroll performance, WebGL lifecycles, HTTP caching, and form handling. Adapts rules to your frontend type and reports exact files and measurements in read only review mode.
 * [`backend-best-practices`](./skills/backend-best-practices/SKILL.md): Checks API auth, resource ownership, input validation, Postgres row level security, private file storage, and payment webhooks. Detects your backend stack first so it skips unused checks and flags real security or billing risks with file and line proof.
 * [`deadcode`](./skills/deadcode/SKILL.md): Scans any language for uncalled functions, unreachable code, unused imports, duplicate rules, and leftover commented blocks. Presents a read only report with line numbers and risk levels first, then runs build or syntax checks after approved cleanup.
 * [`production-readiness`](./skills/production-readiness/SKILL.md): Runs a read only pre launch audit covering SEO metadata, security headers, exposed secrets, forms, 404 pages, and broken links. Groups findings by launch priority with exact file proof and lists separate hosting checks to verify outside the codebase.
