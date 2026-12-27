@@ -15,6 +15,11 @@ Check these items on public facing pages and root layouts.
 * Twitter / X card tags (`twitter:card` such as `summary_large_image`, `twitter:title`, `twitter:description`, and `twitter:image`) are defined alongside Open Graph tags.
 * Referenced `og:image` and `twitter:image` files actually exist in `public/` (or resolve to a valid absolute URL) and do not point to `localhost`.
 
+## Structured Data (JSON-LD)
+
+* Public sites include a valid `<script type="application/ld+json">` block in `<head>` with relevant Schema.org types (such as `WebSite`, `Person`, or `Organization`, including `sameAs` social links where applicable).
+* JSON-LD parses cleanly as valid JSON and uses production URLs rather than `localhost`, staging domains, or placeholder values.
+
 ## Crawlability and Icons
 
 * `favicon.ico` and/or `favicon.png` (or framework icon convention like `app/icon.png`) exists and is linked.
