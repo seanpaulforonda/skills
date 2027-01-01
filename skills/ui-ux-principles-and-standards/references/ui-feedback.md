@@ -20,6 +20,12 @@ Every data driven view or interactive component must handle all five states inst
 * Keep persistent `<label>` elements on form inputs instead of relying on placeholders that disappear when typing.
 * Prevent mistakes before submission with inline validation, clear format hints, and sensible defaults.
 
+### Scannable Typography and Alignment
+* Right align numeric columns in tables and apply `tabular-nums` (`font-variant-numeric: tabular-nums`) so digits line up for quick comparison.
+* Left align multi line body paragraphs instead of centering them so the eye has a consistent left edge to scan.
+* Use sentence case for UI labels, buttons, and menu items (`Save changes`, `Billing settings`) rather than Title Case.
+* Baseline align mixed text sizes on the same line (such as `$240` beside `a night`) instead of vertically centering them.
+
 ### Core Accessibility
 * Maintain WCAG contrast ratios: at least `4.5:1` for normal body text and `3:1` for large text, icons, and UI boundaries.
 * Use semantic `<button>` and `<a>` elements instead of clickable `<div>` elements so keyboard and screen reader users can operate every control.
