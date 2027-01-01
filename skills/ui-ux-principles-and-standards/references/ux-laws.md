@@ -41,3 +41,25 @@ Apply these laws when laying out screens, controls, navigation, and forms.
 
 * Confirm destructive actions (delete, revoke, cancel plan) or offer an Undo toast so mistakes are recoverable.
 * Let users cancel modals, dialogs, and multi step flows without losing already entered work unexpectedly.
+
+## Law of Proximity
+
+* Group related elements (a label, its input, and its helper or error text) with tighter spacing than the gap separating unrelated fields, cards, or sections.
+* Keep action buttons visually closer to the content or form they control than to neighboring sections.
+
+## Von Restorff Effect
+
+* Make the single primary action per view or dialog visually distinct (solid fill, contrast, or weight) from secondary and cancel buttons.
+* Highlight active navigation items, selected states, and validation errors with clear visual contrast rather than subtle tint shifts alone.
+
+## Serial Position Effect
+
+* Place the most important navigation destinations at the start and end of nav bars and mobile tab bars (for example, Home first and Profile or primary action last), and put lower priority items in the middle.
+
+## Tesler's Law
+
+* Absorb inherent complexity in code instead of pushing it onto the user: provide sensible defaults, prefill known values, auto detect formats (such as card type or timezone), and compute derived totals automatically.
+
+## Goal Gradient Effect (Multi Step Flows)
+
+* Show a clear progress bar or step indicator (such as `Step 2 of 4`) in multi step forms, checkouts, and onboarding flows so users can see how close they are to finishing.
